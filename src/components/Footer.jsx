@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Github, Linkedin, Twitter, Mail } from "lucide-react";
+import { Linkedin, Twitter, Mail } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -11,13 +11,13 @@ export default function Footer() {
         </div>
 
         <div className="footer-links">
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="footer-link">
+          <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer" className="footer-link" title="LinkedIn">
             <Linkedin size={20} />
           </a>
-          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="footer-link">
+          <a href="https://twitter.com/YOUR_TWITTER_USERNAME" target="_blank" rel="noopener noreferrer" className="footer-link" title="Twitter">
             <Twitter size={20} />
           </a>
-          <a href="mailto:zabiullaismail980@gmail.com" className="footer-link">
+          <a href="mailto:zabiullaismail980@gmail.com" className="footer-link" title="Email">
             <Mail size={20} />
           </a>
         </div>
